@@ -511,7 +511,7 @@ npm run lint             # Lint code
 This project uses pre-commit hooks to ensure code quality:
 
 - JSON/YAML validation
-- oxlint with auto-fix
+- oxlint
 - oxfmt formatting
 - Commitlint validation
 

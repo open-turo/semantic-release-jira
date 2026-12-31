@@ -17,7 +17,7 @@ repos:
     hooks:
       - id: oxlint
         name: oxlint
-        entry: npx oxlint --fix --quiet --no-error-on-unmatched-pattern
+        entry: npm exec -- oxlint --quiet --no-error-on-unmatched-pattern
         language: system
         files: ^(src|test)/
         types_or: [javascript, ts]
