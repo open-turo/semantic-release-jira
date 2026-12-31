@@ -18,7 +18,6 @@
  * ```
  */
 
-// eslint-disable-next-line import/no-extraneous-dependencies
 import { vi } from "vitest";
 
 import type { SemanticReleaseContext } from "~/types/index.js";
@@ -100,7 +99,6 @@ export function createMockContext(
         message: "fix(PROJ-456): fix critical bug",
       },
     ],
-    // eslint-disable-next-line sonarjs/publicly-writable-directories
     cwd: options.cwd ?? "/tmp/test-repo",
     env: options.env ?? {},
     logger: {

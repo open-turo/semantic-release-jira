@@ -19,9 +19,7 @@
 import type nock from "nock";
 import type { Mock } from "vitest";
 
-// eslint-disable-next-line import/no-extraneous-dependencies
 import { cleanAll, disableNetConnect, enableNetConnect } from "nock";
-// eslint-disable-next-line import/no-extraneous-dependencies
 import { expect, vi } from "vitest";
 
 import type { SemanticReleaseContext } from "~/types/index.js";
