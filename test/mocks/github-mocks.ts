@@ -18,7 +18,6 @@
 
 import type { Octokit } from "@octokit/rest";
 
-// eslint-disable-next-line import/no-extraneous-dependencies
 import { vi } from "vitest";
 
 /**

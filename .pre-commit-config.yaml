@@ -15,6 +15,13 @@ repos:
           )$
   - repo: local
     hooks:
+      - id: oxlint
+        name: oxlint
+        entry: npx oxlint --fix --quiet --no-error-on-unmatched-pattern
+        language: system
+        files: ^(src|test)/
+        types_or: [javascript, ts]
+        stages: [pre-commit]
       - id: oxfmt
         name: oxfmt
         entry: npx oxfmt --no-error-on-unmatched-pattern
@@ -33,13 +40,6 @@ repos:
           - graphql
           - toml
         stages: [pre-commit]
-  - repo: https://github.com/pre-commit/mirrors-eslint
-    rev: v9.39.1
-    hooks:
-      - id: eslint
-        args: [--fix, --quiet]
-        files: (src|test)\/.*\.(ts|tsx|js|jsx|json)?$
-        types: [file]
   - repo: https://github.com/alessandrojcm/commitlint-pre-commit-hook
     rev: v9.27.0
     hooks:
