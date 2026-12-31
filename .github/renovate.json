@@ -2,5 +2,12 @@
   "extends": [
     "github>open-turo/renovate-config#v1.21.3",
     "github>open-turo/renovate-config:npm-lib#v1.21.3"
+  ],
+  "packageRules": [
+    {
+      "description": "Group the Oxc tools (pre-1.0 oxfmt output can change in a minor), so each upgrade is one visible reformat or lint PR",
+      "groupName": "Oxc tools",
+      "matchPackageNames": ["oxfmt", "oxlint", "oxlint-tsgolint"]
+    }
   ]
 }

@@ -13,4 +13,6 @@ export default defineConfig([
     ignores: ["lib"],
     testFramework: "vitest",
   }),
+  // Formatting moves to oxfmt (RFC-502).
+  { rules: { "prettier/prettier": "off" } },
 ]);

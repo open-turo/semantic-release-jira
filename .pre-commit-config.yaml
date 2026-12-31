@@ -13,11 +13,26 @@ repos:
             test/.*/__snapshots__/.*snap|
             sync-environment.patch
           )$
-  - repo: https://github.com/pre-commit/mirrors-prettier
-    rev: v3.1.0
+  - repo: local
     hooks:
-      - id: prettier
-        additional_dependencies: ["prettier@3.9.5"]
+      - id: oxfmt
+        name: oxfmt
+        entry: npx oxfmt --no-error-on-unmatched-pattern
+        language: system
+        types_or:
+          - javascript
+          - jsx
+          - ts
+          - tsx
+          - json
+          - css
+          - scss
+          - markdown
+          - yaml
+          - html
+          - graphql
+          - toml
+        stages: [pre-commit]
   - repo: https://github.com/pre-commit/mirrors-eslint
     rev: v9.39.1
     hooks:
